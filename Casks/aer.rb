@@ -2,11 +2,11 @@ cask "aer" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "1.6.32"
-  sha256 arm:          "71d3008b43d227a79adccf85620d0cdee419df253f46c66fce2dd33ad48ef39d",
-         x86_64:       "b1988e5511cb3cef8550a0908a6b68ceffa1d1072a35266ee80f6eb7d47cb3de",
-         arm64_linux:  "8d8731f3c0e62e0d4747a579100d7a8498218e0cae5b0e2cd00b3144717564ed",
-         x86_64_linux: "8338de1bf2d3076114f99e1c5ede1335bf94070ac1499d9a204b0ddac1102f8a"
+  version "1.6.33"
+  sha256 arm:          "07ab83dd41468e6be085dcc2727e1d10875c812fcff8169cf5b10197a533c2f4",
+         x86_64:       "0014ef2c563fa7e95cc45dc3f9f6dc6115536a3a902f7cfab9cfbbbc546266f7",
+         arm64_linux:  "10d50b5f6c921e99cbfa8801760c8eddb2a9f067a242a17634daa584840723fc",
+         x86_64_linux: "c92c5f18a35776ff5c1969f22d6e4a2d25fc35e026b5f640066cbc354e1fd41b"
 
   url "https://github.com/octoberswimmer/aer-dist/releases/download/v#{version}/aer_#{os}_#{arch}_v#{version}.zip"
   name "aer"
